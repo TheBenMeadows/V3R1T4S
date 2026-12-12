@@ -32,7 +32,7 @@ At the 2026-12-03 reading the table's lower bound 3393 carried label Mea: Benjam
 - Only A(27,8,12) (and its complement cell A(27,8,15)). Each cell has its own package.
 - Not a new construction method: the code is a local-search improvement of the code hosted for the cell (https://aeb.win.tue.nl/codes/cwc/d8/a27.8.12.3387H), which is credited below.
 - Maximality of the code was not checked.
-- The code was not yet in Brouwer's table at either fetch above; it is to be sent to A. E. Brouwer after this claim is filed.
+- The code was not yet in Brouwer's table at any of the three fetches above; it is to be sent to A. E. Brouwer after this claim is filed.
 
 ## Credits
 
