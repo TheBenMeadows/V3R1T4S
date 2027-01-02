@@ -1,0 +1,7 @@
+# How we found it (contributor text, unverified)
+
+Method: an orbit search under a group read from an earlier code, ruin and recreate from the invariant code it gave, then window searches over complete orbits and a re-solve of the words outside a fixed core.
+
+Warren Smith's 13887-word code has five blocks of five coordinates plus one special coordinate, and the generators of an order-625 group of permutations of the 25 block coordinates were read from it. Its 15 complete orbits under that group started an orbit search, which gave a 13135-word invariant code on 2026-12-22. Ruin and recreate took that code to 13926 words (the table's code, pull request #1547), and later runs of the same program gave 13927 and 13928. An orbit-window search under the order-25 subgroup <T, L> then found 13929, and one under the order-5 subgroup <L> found 13930. For the last step the complete <T, L>-orbits of the core stayed fixed while the other words were chosen again as an independent set; started from the 13930-word code, this gave 13935.
+
+What did not work: lengthening the 8905-word A(25,6,11) code of pull request #1648 by a weight-10 layer (best 12826 words), fixed-core filler searches on the 13928-word code and on its invariant part (no gain in 24 repetitions each), and pair-orbit refills over the orbit pairs with the most slack (no improving exchange found). The 8905-word code is not in the chain of the object.
